@@ -32,9 +32,14 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       version: ${{ steps.version.outputs.version }}
+      repo_lowercase: ${{ steps.repo.outputs.repo }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Lowercase repository name
+        id: repo
+        run: |
+          echo "repo=$(echo "${{ github.repository }}" | tr '[:upper:]' '[:lower:]')" >> "$GITHUB_OUTPUT"
       - name: Get version
         id: version
         run: |
