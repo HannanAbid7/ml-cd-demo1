@@ -1,0 +1,33 @@
+# Git
+.git/
+.gitignore
+
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Docker
+Dockerfile
+.dockerignore
+docker-compose*.yml
+
+# Documentation & IDE
+*.md
+.vscode/
+.idea/
+
+# Environment Secrets
+.env
+.env.*
+
+# Logs and Testing
+*.log
+.pytest_cache/
+.coverage
