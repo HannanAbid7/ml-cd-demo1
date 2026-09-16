@@ -23,6 +23,8 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
       - name: Test
+        env:
+          PYTHONPATH: .
         run: pytest
 
   build:
