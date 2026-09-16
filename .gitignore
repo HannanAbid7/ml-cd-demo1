@@ -33,4 +33,5 @@ Thumbs.db
 htmlcov/
 *.log
 models/*.pkl
-models/*.onnx
+models/*.onnxdeploy_key
+deploy_key.pub
